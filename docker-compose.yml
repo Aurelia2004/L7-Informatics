@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  expense-tracker:
+    build: .
+    container_name: expense-tracker
+    tty: true
+    stdin_open: true
+    volumes:
+      # Maps your local SQLite DB so data persists outside the container
+      - ~/.expense_tracker.db:/root/.expense_tracker.db

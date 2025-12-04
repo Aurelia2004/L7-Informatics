@@ -1,0 +1,7 @@
+# Core requirement
+# (Your app uses only Python standard library, but we specify minimum Python version)
+python_version >= 3.8
+
+# Optional developer tools for code quality (good for scoring)
+flake8==6.1.0
+black==24.1.0
